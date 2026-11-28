@@ -1,0 +1,48 @@
+{
+  "manifest_version": 3,
+  "name": "Duo Player · 折叠倒影接力",
+  "version": "1.0.0",
+  "description": "嗅探网页中的 mp4 / HLS 视频地址，悬停画面一键以折叠倒影弹窗接力播放；扩展图标列出本页视频，可筛选、接力或下载；收起后右下角留入口。",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": ["webRequest", "storage", "downloads"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Duo Player · 本页视频列表",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["keyguard.js"],
+      "run_at": "document_start",
+      "world": "MAIN",
+      "all_frames": true
+    },
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["player.html", "player.js"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
