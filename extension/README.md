@@ -4,6 +4,8 @@
 
 适用于 Chrome / Edge（Manifest V3）。无构建、无外部请求，所有依赖本地自带。
 
+📦 已上架 **[Chrome 网上应用店](https://chromewebstore.google.com/detail/mbddbopnhphaaemcmogagaambiepndnd)**，可一键安装、自动更新。
+
 ![播放演示](screenshots/播放演示.gif)
 
 ## 功能特性
@@ -65,7 +67,13 @@
 
 按键时画面浮出 toast 提示（含当前时间 / 音量百分比），约 1s 淡出。全屏状态下单击视频画面也可暂停 / 播放。焦点在宿主网页时由 `keyguard.js` 在页面脚本之前拦截按键并接力进内核，避免与网站自身的空格 / 方向键监听冲突；弹窗未展开时网站按键行为完全不受影响。
 
-## 安装（开发模式加载）
+## 安装
+
+### 方式一：Chrome 网上应用店（推荐）
+
+打开 [Chrome 网上应用店 · Duo Player](https://chromewebstore.google.com/detail/mbddbopnhphaaemcmogagaambiepndnd)，点「添加至 Chrome」即可安装，后续自动更新。
+
+### 方式二：开发模式加载（源码）
 
 1. 地址栏打开 `chrome://extensions/`（Edge 为 `edge://extensions/`）。
 2. 右上角开启「开发者模式」。

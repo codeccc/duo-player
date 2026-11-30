@@ -14,7 +14,7 @@
 | 目录 | 项目 | 形态 | 状态 |
 | --- | --- | --- | --- |
 | [`html-prototype/`](html-prototype/) | HTML 效果原型 | 浏览器直接打开的静态页（图片版 + 视频版） | ✅ 可用 |
-| [`extension/`](extension/) | Duo Player 浏览器扩展 | Manifest V3（Chrome / Edge），嗅探网页视频接力播放 | ✅ 可用 |
+| [`extension/`](extension/) | Duo Player 浏览器扩展 | Manifest V3（Chrome / Edge），已上架 [Chrome 网上应用店](https://chromewebstore.google.com/detail/mbddbopnhphaaemcmogagaambiepndnd) | ✅ 可用 |
 | `pc-tool/` | PC 端工具 | 原生桌面小工具 / 播放器 | 🗓️ 规划中 |
 | `widget/` | 桌面 Widget | 系统小组件 / 壁纸 | 🗓️ 规划中 |
 
@@ -40,7 +40,7 @@
 ## 快速开始
 
 - **跑原型**：浏览器打开 [`html-prototype/`](html-prototype/) 里的 HTML，详见其 [README](html-prototype/README.md)。
-- **装扩展**：开发者模式加载 [`extension/`](extension/) 目录，详见其 [README](extension/README.md)。
+- **装扩展**：从 [Chrome 网上应用店](https://chromewebstore.google.com/detail/mbddbopnhphaaemcmogagaambiepndnd)一键安装，或开发者模式加载 [`extension/`](extension/) 源码，详见其 [README](extension/README.md)。
 
 ## 许可
 
